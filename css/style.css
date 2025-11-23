@@ -1,0 +1,40 @@
+.formulario-customizado {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #dde7dd;
+    border: 2px solid #9ea9ad;
+}
+
+.formulario-customizado {
+    margin-top: 10px;
+    display: block;
+    color:#333;
+}
+
+.formulario-customizado input[type="text"], .formulario-customizado input[type="email"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.button-space {
+    height: 20px; /* Ajuste a altura conforme necessário para um espaçamento adequado */
+}
+
+.submit-button {
+    width: 100%;
+    padding: 10px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color:#e90606;
+    color: black;
+}
